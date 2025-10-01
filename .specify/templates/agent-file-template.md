@@ -19,5 +19,10 @@ Auto-generated from all feature plans. Last updated: [DATE]
 ## Recent Changes
 [LAST 3 FEATURES AND WHAT THEY ADDED]
 
+## Error Handling & Quality Log
+- All compilation errors, warnings, and their resolutions **must** be tracked in `.specify/error-handling-template.md`.
+- This file is updated with every development iteration to maintain code quality and prevent regression of known issues.
+- See Constitution Principle I and the Engineering Quality & Consistency Standards for enforcement.
+
 <!-- MANUAL ADDITIONS START -->
 <!-- MANUAL ADDITIONS END -->

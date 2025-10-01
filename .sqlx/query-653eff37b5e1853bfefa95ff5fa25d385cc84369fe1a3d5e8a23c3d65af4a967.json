@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            CREATE TABLE IF NOT EXISTS events (\n                id TEXT PRIMARY KEY,\n                target_id TEXT NOT NULL,\n                event_type TEXT NOT NULL,\n                severity TEXT NOT NULL,\n                score INTEGER NOT NULL,\n                title TEXT NOT NULL,\n                description TEXT,\n                old_snapshot_id TEXT,\n                new_snapshot_id TEXT NOT NULL,\n                diff_data TEXT,\n                acknowledged_at DATETIME,\n                acknowledged_by TEXT,\n                suppressed_until DATETIME,\n                created_at DATETIME NOT NULL,\n                FOREIGN KEY (target_id) REFERENCES targets (id) ON DELETE CASCADE,\n                FOREIGN KEY (old_snapshot_id) REFERENCES snapshots (id) ON DELETE SET NULL,\n                FOREIGN KEY (new_snapshot_id) REFERENCES snapshots (id) ON DELETE CASCADE\n            )\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "653eff37b5e1853bfefa95ff5fa25d385cc84369fe1a3d5e8a23c3d65af4a967"
+}

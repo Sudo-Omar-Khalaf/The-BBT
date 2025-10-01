@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            CREATE TABLE IF NOT EXISTS consents (\n                id TEXT PRIMARY KEY,\n                target_pattern TEXT NOT NULL,\n                scope TEXT NOT NULL,\n                granted_by TEXT NOT NULL,\n                granted_at DATETIME NOT NULL,\n                expires_at DATETIME,\n                revoked_at DATETIME,\n                notes TEXT\n            )\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "1392d7ff2c4300037775b3857b18d00c56bbe8310f0a3e409217419e46dae76c"
+}

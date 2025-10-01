@@ -1,0 +1,25 @@
+# Clippy configuration for reconbot
+# This configuration enforces strict linting rules in accordance with our constitution
+
+# Deny all warnings in CI
+warn-on-all-lints = true
+
+# Set complexity thresholds
+cognitive-complexity-threshold = 10
+type-complexity-threshold = 250
+
+# Additional strict checks
+avoid-breaking-exported-api = false
+disallowed-methods = [
+    # Prevent unsafe memory operations
+    "std::ptr::read",
+    "std::ptr::write",
+    "std::mem::transmute",
+    # Discourage unwrap in favor of proper error handling
+    "std::option::Option::unwrap",
+    "std::result::Result::unwrap",
+]
+
+# Maximum line length
+max-trait-bounds = 3
+max-fn-params-bools = 2

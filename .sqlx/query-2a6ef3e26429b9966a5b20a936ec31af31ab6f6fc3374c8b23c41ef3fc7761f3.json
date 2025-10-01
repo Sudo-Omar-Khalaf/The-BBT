@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            CREATE TABLE IF NOT EXISTS snapshots (\n                id TEXT PRIMARY KEY,\n                target_id TEXT NOT NULL,\n                tool_name TEXT NOT NULL,\n                tool_version TEXT,\n                execution_id TEXT NOT NULL,\n                content_hash TEXT NOT NULL,\n                raw_output_path TEXT,\n                parsed_data TEXT,\n                exit_code INTEGER,\n                execution_time_ms INTEGER NOT NULL,\n                created_at DATETIME NOT NULL,\n                metadata TEXT DEFAULT 'null',\n                FOREIGN KEY (target_id) REFERENCES targets (id) ON DELETE CASCADE\n            )\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "2a6ef3e26429b9966a5b20a936ec31af31ab6f6fc3374c8b23c41ef3fc7761f3"
+}

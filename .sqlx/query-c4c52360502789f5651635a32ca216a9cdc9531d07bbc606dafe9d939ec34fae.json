@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            CREATE TABLE IF NOT EXISTS targets (\n                id TEXT PRIMARY KEY,\n                domain TEXT NOT NULL UNIQUE,\n                ip_address TEXT,\n                priority TEXT NOT NULL DEFAULT 'medium',\n                status TEXT NOT NULL DEFAULT 'active',\n                created_at DATETIME NOT NULL,\n                updated_at DATETIME NOT NULL,\n                last_scan_at DATETIME,\n                scan_interval_hours INTEGER NOT NULL DEFAULT 24,\n                metadata TEXT DEFAULT 'null'\n            )\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "c4c52360502789f5651635a32ca216a9cdc9531d07bbc606dafe9d939ec34fae"
+}

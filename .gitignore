@@ -1,0 +1,96 @@
+# Rust build artifacts
+/target/
+/target/
+**/*.rlib
+**/*.rmeta
+
+# Incremental backups
+**/*.rs.bk
+
+# Binaries
+reconbot
+reconbot.exe
+reconbot-benchmark
+
+# Databases & local state
+*.db
+*.sqlite
+*.sqlite-journal
+sqlx-data.json
+test.db
+
+# Benchmark & performance outputs
+benchmark-results.json
+benchmark-results/
+benchmark-report-*.md
+criterion/
+/tmp/
+
+# Coverage & reports
+coverage/
+html-report/
+.cov/
+*.lcov
+cobertura.xml
+
+# Logs
+*.log
+log/
+logs/
+
+# Environment / secrets
+.env
+.env.*
+*.secret
+secrets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE / tooling
+.idea/
+.vscode/
+.vscode-test/
+*.code-workspace
+
+# Node / front-end future additions
+node_modules/
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+
+# Python virtualenv (scripts)
+venv/
+.envrc
+.venv/
+
+# Specify tool cache
+.specify/cache/
+.specify/tmp/
+
+# Copilot / AI assistant artifacts
+.github/copilot-instructions.md
+.copilot/
+copilot-logs/
+
+# Temporary script outputs
+scripts/*.out
+scripts/*.tmp
+
+# Generated artifacts & exports
+artifacts/
+exported-reports/
+
+# Misc
+*.bak
+*.tmp
+*.orig
+*.rej
+
+# Local override configs
+clippy.toml.local
+rustfmt.toml.local
